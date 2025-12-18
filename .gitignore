@@ -1,0 +1,34 @@
+# Dependências do Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+
+# Build de produção (TypeScript compilado)
+dist/
+build/
+
+# Variáveis de Ambiente (CRÍTICO: nunca suba senhas/chaves)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Arquivos de Sistema Operacional (Você está no Windows)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store  # Caso alguém do time use Mac
+
+# Configurações de IDE (Opcional, mas recomendado)
+.vscode/
+.idea/
+
+# Docker (Caso você monte volumes dentro da pasta do projeto)
+postgres_data/
+docker-data/
+
+# Prisma (Gerado automaticamente, caso planeje usar sqlite ou cache)
+*.sqlite
+*.sqlite-journal
