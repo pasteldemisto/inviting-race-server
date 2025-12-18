@@ -32,3 +32,4 @@ docker-data/
 # Prisma (Gerado automaticamente, caso planeje usar sqlite ou cache)
 *.sqlite
 *.sqlite-journal
+/src/generated/prisma
